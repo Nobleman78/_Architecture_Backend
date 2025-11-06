@@ -12,7 +12,9 @@ app.use(express.json())
 const ADMIN_EMAILS = [
     'someone2@gmail.com',
     'jesminchakma012@gmail.com',
-    // Add more admin emails as needed
+    // Add more admin emails as needed 
+    // Please add needed gmail
+    
 ];
 
 // Middleware to check if user is admin
